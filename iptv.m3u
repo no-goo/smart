@@ -229,9 +229,9 @@ http://j9fjbohp.tvclub.xyz/iptv/DHTCDDWQAE4SMA/12024/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-rec="0"  tvg-id="74228" tvg-logo="https://epg.iptvx.one/picons/tv1000-cee.png",  Viasat Kino 
 http://j9fjbohp.tvclub.xyz/iptv/DHTCDDWQAE4SMA/12031/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-rec="0" tvg-id="54329" tvg-logo="https://epg.iptvx.one/picons/tv1000-worldkino.png",  Viasat Kino World HD
+http://j9fjbohp.tvclub.xyz/iptv/DHTCDDWQAE4SMA/31448/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-rec="3" catchup-days="3"  tvg-id="76332" tvg-logo="http://epg.propg.net/img/channel_icons/76332.png" ,Viasat Kino Comedy
 http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/76332/hlsx/pl.m3u8
-http://j9fjbohp.tvclub.xyz/iptv/DHTCDDWQAE4SMA/31448/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-rec="3" audio-track="rus" tvg-id="epik-drama" tvg-logo="https://epg.iptvx.one/picons/epik-drama.png", Epic Drama HD
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-rec="0" tvg-id="kinokult" tvg-logo="https://epg.iptvx.one/picons/kinokult.png", КиноКульт HD
