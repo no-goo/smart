@@ -140,8 +140,6 @@ https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv2
 https://streaming.skynetconnect.co.za/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-id="denpobedy" tvg-logo="https://iptvx.one/picons/denpobedy.png" group-title="Кино" ,День Победы
 http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd9utocN8ZjQXaWIi0jPC781tsTWz1ipyOzRtwJg-cZ-byJ691ZdJculnin8V-dS69Y
-#EXTINF:-1 group-title="Кино" tvg-id="nashe-muzhskoe" tvg-logo="https://epg.iptvx.one/picons/nashe-muzhskoe.png",Наше HD 
-https://tvcdnpotok.com/OX5SJ0snif-XnsQNV09rqg/171/1795971154/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/nash-kinopokaz.png" tvg-id="nash-kinopokaz" group-title="Кино", Наш Кинопоказ HD
 https://tinyurl.com/4tfv9tup/2434/index.m3u8 
 #EXTINF:-1 group-title="Кино" tvg-id="patriot" tvg-logo="https://iptvx.one/picons/patriot.png", Патриот
@@ -231,28 +229,6 @@ http://j9fjbohp.tvclub.xyz/iptv/DHTCDDWQAE4SMA/2049/index.m3u8
 http://j9fjbohp.tvclub.xyz/iptv/DHTCDDWQAE4SMA/7261/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="detectivejam" tvg-logo="https://epg.iptvx.one/picons/detectivejam.png",DetectiveJam_HD
 http://88.218.242.237:8001/DetectiveJam_HD
-#EXTINF:-1 group-title="Кино" tvg-rec="7" timeshift="7" tvg-id="6105", FRESH CINEMA 
-https://tvcdnpotok.com/_Gh8SteMAM4pd2X_AHLv4g/2060/1795964229/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-rec="7" timeshift="7" tvg-id="6712",FRESH PREMIERE
-https://tvcdnpotok.com/bfWcBPMXBBLs6cTfk0KDdQ/2067/1795964476/index.m3u8
-#EXTINF:-1 group-title="Кино" group-title="Кино" tvg-id="6711" tvg-rec="7" timeshift="7", Fresh Comedy
-https://tvcdnpotok.com/xB-qHw4JStillDnPIDfriQ/2061/1795964296/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6713" tvg-rec="7" timeshift="7", Fresh Family
-https://tvcdnpotok.com/pzFn_eRM-GbB_pnrNSORNw/2063/1795964402/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6714" tvg-rec="7" timeshift="7", Fresh Rating
-https://tvcdnpotok.com/8nYNhZdLqCJSXiQhKjdiRg/2064/1795964555/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6715" tvg-rec="7" timeshift="7", Fresh VHS
-https://tvcdnpotok.com/8nYNhZdLqCJSXiQhKjdiRg/2064/1795964555/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6716" tvg-rec="7" timeshift="7", Fresh Fantastic
-https://tvcdnpotok.com/-4czWQZ1zvTWqtVIeS8EHg/2066/1795964438/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6718" tvg-rec="7" timeshift="7", Fresh Horror
-https://tvcdnpotok.com/bfWcBPMXBBLs6cTfk0KDdQ/2067/1795964476/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6718" tvg-rec="7" timeshift="7", Fresh Adventure
-https://tvcdnpotok.com/AP1lTFHYXlrWf4Txq7D1aw/2068/1795963794/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6718" tvg-rec="7" timeshift="7", Fresh Romantic
-https://tvcdnpotok.com/gQSiOT0astt9E_9GV8NE-w/2069/1795964616/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="6722" tvg-rec="7" timeshift ", Fresh Thriller
-https://tvcdnpotok.com/gQSiOT0astt9E_9GV8NE-w/2069/1795964616/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="cinema-ru" audio-track="rus" tvg-logo="https://epg.iptvx.one/picons/cinema-ru.png", Cinema 
 http://176.118.197.101/Cinema/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-logo="https://epg.iptvx.one/picons/tvxxi.png" tvg-id="tvxxi" catchup-days="0", TV XXI
@@ -297,8 +273,6 @@ http://195.64.140.147:10044/44
 http://195.64.140.147:10046/46
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/ostrosiuzhetnoe-hd.png" tvg-id="ostrosiuzhetnoe-hd" group-title="Кино", Остросюжетное HD
 https://tinyurl.com/2x47stw5/902.m3u8
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/blokbaster.png" tvg-id="blokbaster-hd" group-title="Кино" ", Блокбастер HD
-https://tvcdnpotok.com/xfE_QwzmM5frkZT1TbLWqg/219/1795971280/index.m3u8
 #EXTINF:-1 tvg-id="kinopokaz-hd" tvg-logo="https://epg.iptvx.one/picons/kinopokaz.png" group-title="Кино", Кинопоказ HD
 http://176.118.197.101/Kinopokaz/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus" tvg-logo="https://epg.iptvx.one/picons/khit.png", Хит HD
