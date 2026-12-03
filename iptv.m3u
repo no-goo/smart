@@ -160,7 +160,7 @@ https://live.uspeh.my/8059/video.m3u8?token=XXM4p2j6rPXVpT18
 https://tinyurl.com/4tfv9tup/11013/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="4682" tvg-logo="http://epg.one/img2/4682.png", CineMan
 http://stream.mcquack.net/349/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="7485" tvg-logo="http://epg.one/img2/7485.png" tvg-rec="0, CineMan Premium
+#EXTINF:-1 group-title="Кино" tvg-id="7485" tvg-logo="http://epg.one/img2/7485.png" tvg-rec="0,CineMan Premium
 https://tinyurl.com/4tfv9tup/20112/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="4683"  tvg-rec="7", CineMan Top
 https://tinyurl.com/4tfv9tup/11005/index.m3u8
@@ -641,13 +641,11 @@ http://j9fjbohp.tvclub.xyz/iptv/DHTCDDWQAE4SMA/2141/index.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Bridge
 http://stream.mcquack.net/318/index.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus" tvg-rec="7" timeshift="7", Bridge Classic
-http://stream.mcquack.net/272/index.m3u8
+https://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Bridge Deluxe HD
-http://stream.mcquack.net/92/index.m3u8
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Bridge Hits
-http://stream.mcquack.net/320/index.m3u8
-#EXTINF:-1 group-title="Музыка" audio-track="rus", Bridge Русский хит
-http://stream.mcquack.net/320/index.m3u8
+http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-logo="http://epg.one/img2/88047.png" tvg-id="no_epg_music",Deluxe Dance
 https://bl.rutube.ru/livestream/47fdffd6ab82bbab0a19039d7018839f/index.m3u8?s=OEDc7YtWFRVhgnKKuNV2Vw&e=2069285078&scheme=https
 #EXTINF:-1 group-title="Музыка" tvg-logo="https://epg.iptvx.one./picons/deluxe-music-de.png" tvg-id="deluxe-music-de",Deluxe Music
@@ -662,7 +660,6 @@ https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=v7
 http://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NKfVymH.png" tvg-id="no_epg_music" group-title="Музыка",Kiss TV
 http://livestream.siliconweb.com/live/kissfm/index.m3u8
-
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="bridge-hd" tvg-logo="https://epg.iptvx.one/picons/bridge-hd.png",Bridge Deluxe HD
