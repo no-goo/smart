@@ -267,9 +267,9 @@ https://tinyurl.com/teh55yef/31931/index.m3u8
 https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=HWANEzZmO-O7k3FsF5_sxA&e=2092523776&scheme=https
 #EXTINF:-1 group-title="Кино" audio-track="rus" tvg-id="foxlife", FX Life HD
 https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=WIAXpvLvDKtWA_LSLZMD7g&e=2092523776&scheme=https
-#EXTINF:-1 group-title="Кино  tvg-id="6700" tvg-logo="https://icon.uspeh.my/icon/BOX%20Oscar%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8986/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", BOX Oscar HD
+#EXTINF:-1 group-title="Кино"  tvg-id="6700" tvg-logo="https://icon.uspeh.my/icon/BOX%20Oscar%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8986/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", BOX Oscar HD
 https://live.uspeh.my/8986/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 group-title="Кино tvg-id="6696"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Franchise%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8982/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", BOX Franchise HD
+#EXTINF:-1 group-title="Кино" tvg-id="6696"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Franchise%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8982/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1", BOX Franchise HD
 https://live.uspeh.my/8982/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1  group-title="Кино" tvg-id="RodnoeKino.ru" tvg-name="Rodnoe Kino", Родное кино 
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
